@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#fff0ad" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="description" content="一份写给 22 岁的生日星光地图" />
+  <title>给最可爱的 22 岁 · 星光地图</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="editor.css" />
+  <link rel="stylesheet" href="envelope.css" />
+  <link rel="stylesheet" href="seals.css" />
+  <link rel="stylesheet" href="final.css" />
+  <link rel="stylesheet" href="photos.css" />
+  <link rel="stylesheet" href="tap.css" />
+  <link rel="stylesheet" href="falling-stars.css?v=20260711-1" />
+  <link rel="stylesheet" href="mobile-compat.css?v=20260711-1" />
+</head>
+<body>
+  <div class="paper-grain" aria-hidden="true"></div>
+  <div class="falling-stars" aria-hidden="true">
+    <i class="falling-star" style="--left:6%;--size:8px;--duration:24s;--delay:-3s;--drift:22px"></i>
+    <i class="falling-star" style="--left:17%;--size:5px;--duration:19s;--delay:-12s;--drift:-16px"></i>
+    <i class="falling-star" style="--left:29%;--size:7px;--duration:27s;--delay:-18s;--drift:30px"></i>
+    <i class="falling-star" style="--left:42%;--size:4px;--duration:21s;--delay:-8s;--drift:-24px"></i>
+    <i class="falling-star" style="--left:55%;--size:6px;--duration:25s;--delay:-21s;--drift:18px"></i>
+    <i class="falling-star" style="--left:68%;--size:8px;--duration:29s;--delay:-14s;--drift:-28px"></i>
+    <i class="falling-star" style="--left:79%;--size:5px;--duration:22s;--delay:-5s;--drift:25px"></i>
+    <i class="falling-star" style="--left:91%;--size:7px;--duration:26s;--delay:-25s;--drift:-20px"></i>
+    <i class="falling-star" style="--left:11%;--size:4px;--duration:31s;--delay:-29s;--drift:14px"></i>
+    <i class="falling-star" style="--left:87%;--size:4px;--duration:23s;--delay:-17s;--drift:-14px"></i>
+  </div>
+  <div id="app" class="app-shell">
+    <header id="topbar" class="topbar is-hidden">
+      <button id="home-btn" class="brand-button" type="button" aria-label="返回星光地图">给最可爱的小唐</button>
+      <div class="topbar-actions">
+        <div id="progress-pill" class="progress-pill" aria-live="polite">☆ 0 / 22</div>
+        <button id="music-btn" class="icon-button" type="button" aria-label="播放背景音乐">♫</button>
+        <button id="reset-btn" class="icon-button subtle" type="button" aria-label="重新体验">↻</button>
+      </div>
+    </header>
+    <main>
+      <section id="invite-screen" class="screen invite-screen is-active" aria-labelledby="invite-title">
+        <div class="floating-star star-one">✦</div>
+        <div class="floating-star star-two">✧</div>
+        <div class="floating-star star-three">✦</div>
+        <div class="invite-card paper-card">
+          <div class="tape tape-pink" aria-hidden="true"></div>
+          <div class="envelope-illustration" aria-hidden="true">✉️</div>
+          <p class="eyebrow">A little birthday adventure</p>
+          <h1 id="invite-title">给最可爱的小唐<br /><span>22 岁</span></h1>
+          <p id="invite-copy" class="invite-copy">今天有一份只属于小唐的生日冒险<br />收集 22 颗星星，有奖励哦</p>
+          <button id="begin-btn" class="primary-button" type="button">开启我的星光地图 <span>→</span></button>
+          <p class="tiny-note">建议戴上耳机 · 音乐会由你亲手开启</p>
+        </div>
+        <p class="invite-footer">made with all my love · 2026</p>
+      </section>
+
+      <section id="map-screen" class="screen map-screen" aria-labelledby="map-title" hidden>
+        <div class="map-intro">
+          <p class="eyebrow">your little universe</p>
+          <h2 id="map-title">收集22颗星星有大奖，<br /><span>那就是我的祝福和信。</span></h2>
+          <p id="map-subtitle">每一颗星星里，都藏着一段回忆（不许说照片丑）。</p>
+        </div>
+        <div id="chapter-map" class="chapter-map" aria-live="polite"></div>
+        <div id="map-finale-hint" class="finale-hint" hidden>五封信都已经在等你了。再走近一点，看看最后的星光 ✦</div>
+      </section>
+
+      <section id="final-screen" class="screen final-screen" aria-labelledby="final-title" hidden>
+        <div class="final-card paper-card">
+          <div class="final-sparkles" aria-hidden="true">✦　✧　✦</div>
+          <div class="cake-illustration" aria-hidden="true">🎂</div>
+          <p class="eyebrow">the end of this little universe</p>
+          <h2 id="final-title">祝小唐22岁生日快乐，<br /><span>我最喜欢小唐</span></h2>
+          <p id="final-copy">小唐真棒，和我一起走完了这五段路，谢谢你出现在我的人生中，就让我们继续一起努力，走出属于我们的平凡而又美好星光之路。</p>
+          <div class="final-actions">
+            <button id="back-map-btn" class="secondary-button" type="button">再看一遍星光地图</button>
+            <button id="restart-btn" class="text-button" type="button">从头开始</button>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+  <audio id="background-audio" src="assets/audio/background.mp3" loop preload="metadata" playsinline></audio>
+
+  <div id="memory-modal" class="modal-backdrop" hidden>
+    <section class="modal-card memory-modal" role="dialog" aria-modal="true" aria-labelledby="memory-title">
+      <button class="modal-close" data-close-modal="memory-modal" type="button" aria-label="关闭回忆">×</button>
+      <div id="memory-photo" class="memory-photo" role="img" aria-label="回忆照片占位图"></div>
+      <div class="memory-meta"><span id="memory-chapter"></span><span id="memory-star-number"></span></div>
+      <h2 id="memory-title"></h2>
+      <p id="memory-text"></p>
+      <button id="memory-done-btn" class="primary-button full-button" type="button">把这颗星星收好 <span>✦</span></button>
+    </section>
+  </div>
+
+  <div id="envelope-modal" class="modal-backdrop" hidden>
+    <section class="modal-card envelope-modal" role="dialog" aria-modal="true" aria-labelledby="envelope-title">
+      <button class="modal-close" data-close-modal="envelope-modal" type="button" aria-label="关闭信封">×</button>
+      <div id="envelope-stage" class="envelope-stage">
+        <button id="envelope-visual" class="letter-envelope" type="button" aria-label="打开这封信">
+          <span class="envelope-shadow" aria-hidden="true"></span>
+          <span class="envelope-letter-preview" aria-hidden="true"></span>
+          <span class="envelope-back" aria-hidden="true"></span>
+          <span class="envelope-flap" aria-hidden="true"></span>
+          <span class="envelope-front" aria-hidden="true"></span>
+          <span id="envelope-seal" class="envelope-seal" aria-hidden="true">✦</span>
+        </button>
+        <p id="envelope-hint" class="envelope-hint">点击信封，打开写给你的信</p>
+      </div>
+      <div id="envelope-content" class="envelope-content" hidden>
+        <p id="envelope-kicker" class="eyebrow"></p>
+        <h2 id="envelope-title"></h2>
+        <div id="envelope-letter" class="letter-paper"></div>
+        <div class="audio-player">
+          <button id="voice-btn" class="voice-button" type="button" aria-label="播放这段语音">▶</button>
+          <div class="audio-copy"><strong>想亲口说给你听</strong><span id="audio-status">点击播放我的语音</span></div>
+          <div class="waveform" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        </div>
+        <audio id="voice-audio" preload="metadata" playsinline></audio>
+        <p id="audio-note" class="audio-note" hidden></p>
+        <button id="envelope-done-btn" class="secondary-button full-button" type="button">收好这封信 <span>♡</span></button>
+      </div>
+    </section>
+  </div>
+
+  <div id="confirm-modal" class="modal-backdrop" hidden>
+    <section class="modal-card confirm-modal" role="dialog" aria-modal="true" aria-labelledby="confirm-title">
+      <div class="confirm-icon">↻</div>
+      <h2 id="confirm-title">要重新开始吗？</h2>
+      <p>已经收集的星星和打开的信封会被清空。</p>
+      <div class="confirm-actions"><button id="confirm-cancel" class="secondary-button" type="button">先不重来</button><button id="confirm-reset" class="text-button danger" type="button">重新开始</button></div>
+    </section>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div id="tap-burst-layer" aria-hidden="true"></div>
+  <script type="module" src="app.js?v=20260710-13"></script>
+</body>
+</html>

@@ -1,0 +1,4 @@
+#tap-burst-layer{position:fixed;inset:0;z-index:40;pointer-events:none;overflow:hidden}
+.tap-burst{position:fixed;width:clamp(66px,21vw,92px);height:auto;aspect-ratio:1;object-fit:cover;transform:translate(-50%,-50%) scale(.68) rotate(-8deg);border-radius:18%;box-shadow:0 7px 18px #5f42652b;animation:tap-burst-in-out .58s cubic-bezier(.22,.8,.3,1) both;will-change:transform,opacity}
+@keyframes tap-burst-in-out{0%{opacity:0;transform:translate(-50%,-50%) scale(.68) rotate(-8deg)}22%{opacity:1;transform:translate(-50%,-50%) scale(1) rotate(2deg)}65%{opacity:1;transform:translate(-50%,-50%) scale(1.02) rotate(0)}100%{opacity:0;transform:translate(-50%,-50%) scale(.86) rotate(7deg)}}
+@media(prefers-reduced-motion:reduce){.tap-burst{animation-duration:.2s}}

@@ -1,0 +1,7 @@
+.falling-stars{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none}
+.falling-star{position:absolute;top:-12vh;left:var(--left);width:var(--size);height:var(--size);display:block;background:linear-gradient(135deg,#fffdf0,#f5bd70);clip-path:polygon(50% 0,61% 38%,100% 50%,61% 62%,50% 100%,39% 62%,0 50%,39% 38%);opacity:0;filter:drop-shadow(0 0 5px #f7c98288);animation:star-fall var(--duration) linear var(--delay) infinite}
+.falling-star:nth-child(2n){background:linear-gradient(135deg,#fff,#e99ebc);filter:drop-shadow(0 0 5px #e99ebc66)}
+.falling-star:nth-child(3n){background:linear-gradient(135deg,#fff,#9ed6c9);filter:drop-shadow(0 0 5px #9ed6c966)}
+@keyframes star-fall{0%{opacity:0;transform:translate3d(0,-12vh,0) rotate(0deg)}12%{opacity:.58}74%{opacity:.42}100%{opacity:0;transform:translate3d(var(--drift),112vh,0) rotate(180deg)}}
+@media(max-width:430px){.falling-star:nth-child(n+9){display:none}.falling-star{opacity:0;animation-duration:calc(var(--duration) + 4s)}}
+@media(prefers-reduced-motion:reduce){.falling-stars{display:none}}
